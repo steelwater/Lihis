@@ -1,0 +1,85 @@
+{
+  "entries": [
+    {
+      "id": "lost-bag",
+      "title": "The Lost Bag and History Journal",
+      "type": "artifact",
+      "status": "canon",
+      "path": "lore/artifacts/lost-bag.md"
+    },
+    {
+      "id": "terminal-lore-connection",
+      "title": "Relationship to Terminal Lore",
+      "type": "continuity",
+      "status": "canon",
+      "path": "lore/continuity/terminal-lore.md"
+    },
+    {
+      "id": "timeline",
+      "title": "Lihis Timeline",
+      "type": "continuity",
+      "status": "canon",
+      "path": "lore/continuity/timeline.md"
+    },
+    {
+      "id": "denma-l-roxas",
+      "title": "Denma L. Roxas",
+      "type": "entity",
+      "status": "canon",
+      "path": "lore/entities/denma-l-roxas.md"
+    },
+    {
+      "id": "lihis-00",
+      "title": "LIHIS 00",
+      "type": "event",
+      "status": "canon",
+      "path": "lore/events/lihis-00.md"
+    },
+    {
+      "id": "lore-index",
+      "title": "Lihis Lore Index",
+      "path": "lore/index.md",
+      "type": "index"
+    },
+    {
+      "id": "book-of-memories",
+      "title": "The Book of Memories",
+      "path": "book-of-memories/README.md",
+      "type": "story-archive"
+    },
+    {
+      "id": "canon-policy",
+      "title": "Canon Policy",
+      "path": "docs/canon-policy.md",
+      "type": "continuity"
+    },
+    {
+      "id": "sigbinan-co",
+      "title": "Sigbinan.co",
+      "type": "entity",
+      "status": "canon",
+      "path": "lore/entities/sigbinan-co.md"
+    },
+    {
+      "id": "story-sigbinan",
+      "title": "Sigbinan.co Story",
+      "type": "story-index",
+      "status": "draft",
+      "path": "story/sigbinan.co/README.md"
+    },
+    {
+      "id": "sigbinan-story-01",
+      "title": "The Crossing",
+      "type": "chapter",
+      "status": "draft",
+      "path": "story/sigbinan.co/chapters/01-the-crossing.md"
+    },
+    {
+      "id": "sigbinan-pre-lihis-site",
+      "title": "Sigbinan.co Pre-Lihis Website",
+      "type": "fictional-website",
+      "status": "draft",
+      "path": "world/sigbinan.co/pre-lihis/index.html"
+    }
+  ]
+}
