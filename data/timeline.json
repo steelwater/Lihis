@@ -1,0 +1,15 @@
+{
+  "timeline": [
+    {
+      "id": "lihis-00",
+      "date": "2042",
+      "date_precision": "approximate",
+      "era": "sigbinan",
+      "title": "Denma L. Roxas loses the bag in the lilo during the Sibulan–Liloan crossing",
+      "status": "canon",
+      "destination_era": "precolonial Cebu",
+      "destination_date": null,
+      "path": "lore/events/lihis-00.md"
+    }
+  ]
+}

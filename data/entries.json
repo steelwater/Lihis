@@ -1,0 +1,64 @@
+{
+  "entries": [
+    {
+      "id": "lost-bag",
+      "title": "The Lost Bag and History Journal",
+      "type": "artifact",
+      "status": "canon",
+      "path": "lore/artifacts/lost-bag.md"
+    },
+    {
+      "id": "terminal-lore-connection",
+      "title": "Relationship to Terminal Lore",
+      "type": "continuity",
+      "status": "canon",
+      "path": "lore/continuity/terminal-lore.md"
+    },
+    {
+      "id": "timeline",
+      "title": "Lihis Timeline",
+      "type": "continuity",
+      "status": "canon",
+      "path": "lore/continuity/timeline.md"
+    },
+    {
+      "id": "unresolved-questions",
+      "title": "Unresolved Questions",
+      "type": "continuity",
+      "status": "draft",
+      "path": "lore/continuity/unresolved-questions.md"
+    },
+    {
+      "id": "denma-l-roxas",
+      "title": "Denma L. Roxas",
+      "type": "entity",
+      "status": "canon",
+      "path": "lore/entities/denma-l-roxas.md"
+    },
+    {
+      "id": "lihis-00",
+      "title": "LIHIS 00",
+      "type": "event",
+      "status": "canon",
+      "path": "lore/events/lihis-00.md"
+    },
+    {
+      "id": "lore-index",
+      "title": "Lihis Lore Index",
+      "path": "lore/index.md",
+      "type": "index"
+    },
+    {
+      "id": "book-of-memories",
+      "title": "The Book of Memories",
+      "path": "book-of-memories/README.md",
+      "type": "story-archive"
+    },
+    {
+      "id": "canon-policy",
+      "title": "Canon Policy",
+      "path": "docs/canon-policy.md",
+      "type": "continuity"
+    }
+  ]
+}
