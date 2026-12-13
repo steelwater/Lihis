@@ -4,7 +4,7 @@ title: LIHIS 00
 type: event
 status: canon
 tags: [lihis, chronolith, sigbinan, tanon-strait, temporal-displacement]
-related: [denma-l-roxas, lost-bag, timeline, terminal-lore-connection]
+related: [denma-l-roxas, sigbinan-co, lost-bag, timeline, terminal-lore-connection]
 ---
 
 # LIHIS 00
@@ -15,7 +15,7 @@ related: [denma-l-roxas, lost-bag, timeline, terminal-lore-connection]
 
 ## The crossing
 
-Denma L. Roxas, a member of the sigbinan.co staff, is travelling from Sibulan Port in Negros Oriental to Liloan Port in Cebu aboard a passenger pumpboat. The purpose of the journey is to consult the archives at the Cebu National Museum for research.
+Denma L. Roxas, a member of the [sigbinan.co](../entities/sigbinan-co.md) staff, is travelling from Sibulan Port in Negros Oriental to Liloan Port in Cebu aboard a passenger pumpboat. The purpose of the journey is to consult the archives at the Cebu National Museum for research.
 
 Denma carries a personal bag containing an unfinished historical research journal, a crucifix containing a Chronolith shard, and other items whose identities remain undetermined.
 
@@ -37,4 +37,4 @@ Duma Metro exists both before and after LIHIS 00. The essential events of Termin
 
 LIHIS 00 is the only numbered canonical Lihis event at present. The emergence of the mga Kalag (Specters) is associated with a subsequent, as-yet unidentified Lihis event, not LIHIS 00 itself.
 
-The exact arrival date, finder, local leader, mechanism of the anomaly, contents of the remaining bag and earliest documentary evidence are unresolved. No exact historical dates or astronomical events have been assigned.
+No exact historical dates or astronomical events have been assigned. Development questions are tracked in [GitHub Issues](https://github.com/steelwater/Lihis/issues).

@@ -22,13 +22,6 @@
       "path": "lore/continuity/timeline.md"
     },
     {
-      "id": "unresolved-questions",
-      "title": "Unresolved Questions",
-      "type": "continuity",
-      "status": "draft",
-      "path": "lore/continuity/unresolved-questions.md"
-    },
-    {
       "id": "denma-l-roxas",
       "title": "Denma L. Roxas",
       "type": "entity",
@@ -59,6 +52,34 @@
       "title": "Canon Policy",
       "path": "docs/canon-policy.md",
       "type": "continuity"
+    },
+    {
+      "id": "sigbinan-co",
+      "title": "Sigbinan.co",
+      "type": "entity",
+      "status": "canon",
+      "path": "lore/entities/sigbinan-co.md"
+    },
+    {
+      "id": "story-sigbinan",
+      "title": "Sigbinan.co Story",
+      "type": "story-index",
+      "status": "draft",
+      "path": "story/sigbinan.co/README.md"
+    },
+    {
+      "id": "sigbinan-story-01",
+      "title": "The Crossing",
+      "type": "chapter",
+      "status": "draft",
+      "path": "story/sigbinan.co/chapters/01-the-crossing.md"
+    },
+    {
+      "id": "sigbinan-pre-lihis-site",
+      "title": "Sigbinan.co Pre-Lihis Website",
+      "type": "fictional-website",
+      "status": "draft",
+      "path": "world/sigbinan.co/pre-lihis/index.html"
     }
   ]
 }
